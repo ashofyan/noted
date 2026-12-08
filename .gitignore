@@ -112,3 +112,6 @@ Homestead.yaml
 /bootstrap/cache/
 /storage/app/
 /storage/framework/
+
+AGENTS.md
+CLAUDE.md
